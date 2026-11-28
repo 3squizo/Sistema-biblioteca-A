@@ -1,11 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+{% extends "base.html" %}
+
+{% block titulo %}Buqueda{% endblock %}
+
+{% block main %}
     
 <h2>Buscar libro por ID</h2>
 
@@ -17,7 +14,4 @@
 <h3>Resultado de la búsqueda</h3>
 
 <p id="resultadoBusqueda"></p>
-
-<script src="/static/biblioteca.js"></script>
-</body>
-</html>
+{% endblock %}

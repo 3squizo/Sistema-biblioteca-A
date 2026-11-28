@@ -1,11 +1,8 @@
-
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Registro de libros</title>
+{% extends "base.html" %}
+    {% block titulo %}Registrar Libros{% endblock %}
 </head>
 <body>
+{% block main%}
 
     <h2>Registrar nuevo libro</h2>
 
@@ -27,7 +24,4 @@
 
     <p id="mensaje"></p>
 
-    <script src="{{ url_for('static', filename='biblioteca.js') }}"></script>
-
-</body>
-</html>
+{% endblock %}
