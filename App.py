@@ -74,7 +74,7 @@ def listado_de_prestamos():
 
 # GET /api/libros/
 @app.route('/api/libros/', methods = ['GET'])
-@jwt_required()
+# @jwt_required()
 def listar_libros():
     cursor = mysql.connection.cursor()
     sql = "SELECT * FROM libros"
@@ -85,7 +85,7 @@ def listar_libros():
 
 #GET /api/libros/<id>
 @app.route('/api/libros/<int:id>', methods = ['GET'])
-@jwt_required() 
+# @jwt_required() 
 def listar_libro(id):
     cursor = mysql.connection.cursor()
     sql = "SELECT * FROM libros WHERE id = %s"
@@ -99,7 +99,7 @@ def listar_libro(id):
 
 # POST /api/libros   para registrar un libro
 @app.route('/api/libros', methods=['POST'])
-@jwt_required()  #proteccion con el decorador jwt
+# @jwt_required()  #proteccion con el decorador jwt
 def registrar_libro(): 
     rol = get_jwt()['rol']
     if rol != 'operador':

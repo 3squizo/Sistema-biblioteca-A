@@ -34,6 +34,7 @@ function listarLibros() {
 
             let modificar = document.createElement("a");
             modificar.textContent = "Modificar";
+            modificar.classList.add("btn", "btn-outline-warning")
             modificar.href = "/modificar-libro/" + data[i].id;
 
             celda.appendChild(modificar);
@@ -42,6 +43,7 @@ function listarLibros() {
 
             let eliminar = document.createElement("button");
             eliminar.textContent = "Eliminar";
+            eliminar.classList.add("btn", "btn-outline-danger");
 
             eliminar.onclick = function() {
                 eliminarLibro(data[i].id);
