@@ -4,13 +4,19 @@
 
 {% block main %}
     
-<h2>Buscar libro por ID</h2>
-
-<label>ID del libro:</label>
-<input type="number" id="idBuscar" min="1">
-
-<button onclick="buscarLibro()">Buscar libro</button>
-
+<div class="card shadow-sm">
+    <div class="card-header">
+        <h2>Buscar libro por ID</h2>
+    </div>
+    <div class="card-body">
+        <div class="mb-3">
+            <label for="">ID del libro</label>
+            <input type="number" id="idBuscar" min="1" class="form-control">
+            <br>
+            <button onclick="buscarLibro()" class="btn btn-outline-primary"> Buscar Libro</button>
+        </div>
+    </div>
+</div>
 <h3>Resultado de la búsqueda</h3>
 
 <p id="resultadoBusqueda"></p>

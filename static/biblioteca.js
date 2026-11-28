@@ -299,6 +299,7 @@ function cargarPrestamos() {
                 let boton = document.createElement("button");
                 boton.type = "button";
                 boton.textContent = "Devolver";
+                boton.classList.add("btn", "btn-outline-secondary")
                 boton.onclick = function() {
                     devolverPrestamo(data[i].id);
                 };
