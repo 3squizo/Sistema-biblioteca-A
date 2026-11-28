@@ -3,39 +3,37 @@
 {% block titulo %} Biblioteca {% endblock %}
 
 {% block main %}
-<main>
-    <h1>Biblioteca</h1>
-    <p class="subtitulo">Registro y devolución de préstamos</p>
-    
-    <section>
-        <h2>Nuevo préstamo</h2>
-        <form id="formPrestamo">
-            <label for="libro">Libro disponible</label>
-            <select id="libro" required>
-                <option value="">Cargando libros...</option>
-            </select>
+<h1>Biblioteca</h1>
+<p class="subtitulo">Registro y devolución de préstamos</p>
 
-            <label for="estudiante">Nombre del estudiante</label>
-            <input id="estudiante" type="text" maxlength="100" required
-                   placeholder="Ej. María Quispe">
+<section>
+    <h2>Nuevo préstamo</h2>
+    <form id="formPrestamo">
+        <label for="libro">Libro disponible</label>
+        <select id="libro" required>
+            <option value="">Cargando libros...</option>
+        </select>
 
-            <button id="btnRegistrar" type="submit">Registrar préstamo</button>
-        </form>
-    </section>
+        <label for="estudiante">Nombre del estudiante</label>
+        <input id="estudiante" type="text" maxlength="100" required
+               placeholder="Ej. María Quispe">
 
-    <p id="mensaje" role="status" aria-live="polite"></p>
+        <button id="btnRegistrar" type="submit">Registrar préstamo</button>
+    </form>
+</section>
 
-    <section>
-        <h2>Préstamos pendientes</h2>
-         
-        <div class="tabla">
-            <table>
-                <thead>
-                    <tr><th>ID</th><th>Libro</th><th>Estudiante</th><th>Acción</th></tr>
-                </thead>
-                <tbody id="tablaPrestamos"></tbody>
-            </table>
-        </div>
-    </section>
-</main>
+<p id="mensaje" role="status" aria-live="polite"></p>
+
+<section>
+    <h2>Préstamos pendientes</h2>
+     
+    <div class="tabla">
+        <table>
+            <thead>
+                <tr><th>ID</th><th>Libro</th><th>Estudiante</th><th>Acción</th></tr>
+            </thead>
+            <tbody id="tablaPrestamos"></tbody>
+        </table>
+    </div>
+</section>
 {% endblock %}
